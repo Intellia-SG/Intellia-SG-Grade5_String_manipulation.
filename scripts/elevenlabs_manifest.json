@@ -1,0 +1,866 @@
+[
+  {
+    "id": "intro",
+    "text": "Join Byte the robot on a playful Python adventure. Learn how to store, join, repeat, count and change text."
+  },
+  {
+    "id": "wonder-1",
+    "text": "Python uses strings to store text. A string can contain letters, spaces and symbols."
+  },
+  {
+    "id": "wonder-2",
+    "text": "What happens when we join two strings?"
+  },
+  {
+    "id": "story-1",
+    "text": "Byte is getting ready for the school coding carnival. Byte needs to greet visitors, display team names and read secret messages. Every message is text — and Python stores text as a string."
+  },
+  {
+    "id": "story-2",
+    "text": "A string is text inside quotation marks. Single quotes and double quotes both work."
+  },
+  {
+    "id": "story-3",
+    "text": "The plus operator joins strings. Include a space in one of the strings if you want a space in the result."
+  },
+  {
+    "id": "story-4",
+    "text": "The multiplication operator repeats a string a chosen number of times."
+  },
+  {
+    "id": "story-5",
+    "text": "The len function counts every character in a string, including spaces and punctuation."
+  },
+  {
+    "id": "story-6",
+    "text": "String positions start at zero. Index zero is the first character, and negative one is the last character."
+  },
+  {
+    "id": "story-7",
+    "text": "The upper method makes letters uppercase. The lower method makes letters lowercase."
+  },
+  {
+    "id": "lab-1",
+    "text": "Use the plus operator to join two strings. Try changing the first and second strings."
+  },
+  {
+    "id": "lab-2",
+    "text": "Use the multiplication operator to repeat a string. Choose a repeat count."
+  },
+  {
+    "id": "lab-3",
+    "text": "Explore len, upper and lower using your own message."
+  },
+  {
+    "id": "reflect-1",
+    "text": "You have explored many ways to work with text in Python."
+  },
+  {
+    "id": "reflect-2",
+    "text": "Which string tool helped you most?"
+  },
+  {
+    "id": "encouragement",
+    "text": "Great work. Keep experimenting with Python strings."
+  },
+  {
+    "id": "practice-w1-q1",
+    "text": "Mia is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q1-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q2",
+    "text": "Leo is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q2-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q3",
+    "text": "Ava is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q3-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q4",
+    "text": "Noah is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q4-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q5",
+    "text": "Zara is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q5-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q6",
+    "text": "Kai is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q6-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q7",
+    "text": "Ira is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q7-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q8",
+    "text": "Sam is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q8-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q9",
+    "text": "Tara is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q9-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w1-q10",
+    "text": "Dev is checking Python values. Which value is a string?"
+  },
+  {
+    "id": "practice-w1-q10-hint",
+    "text": "Hint. A string is text written inside quotation marks. Even \"123\" is a string because it is inside quotation marks."
+  },
+  {
+    "id": "practice-w2-q1",
+    "text": "What is the output of this Python code?\n\nprint(\"Mia\" + \"Fox\")"
+  },
+  {
+    "id": "practice-w2-q1-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q2",
+    "text": "What is the output of this Python code?\n\nprint(\"Leo\" + \"Bird\")"
+  },
+  {
+    "id": "practice-w2-q2-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q3",
+    "text": "What is the output of this Python code?\n\nprint(\"Ava\" + \"Star\")"
+  },
+  {
+    "id": "practice-w2-q3-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q4",
+    "text": "What is the output of this Python code?\n\nprint(\"Noah\" + \"Moon\")"
+  },
+  {
+    "id": "practice-w2-q4-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q5",
+    "text": "What is the output of this Python code?\n\nprint(\"Zara\" + \"Bee\")"
+  },
+  {
+    "id": "practice-w2-q5-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q6",
+    "text": "What is the output of this Python code?\n\nprint(\"Kai\" + \"Bot\")"
+  },
+  {
+    "id": "practice-w2-q6-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q7",
+    "text": "What is the output of this Python code?\n\nprint(\"Ira\" + \"Cat\")"
+  },
+  {
+    "id": "practice-w2-q7-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q8",
+    "text": "What is the output of this Python code?\n\nprint(\"Sam\" + \"Ray\")"
+  },
+  {
+    "id": "practice-w2-q8-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q9",
+    "text": "What is the output of this Python code?\n\nprint(\"Tara\" + \"Cup\")"
+  },
+  {
+    "id": "practice-w2-q9-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w2-q10",
+    "text": "What is the output of this Python code?\n\nprint(\"Dev\" + \"Joy\")"
+  },
+  {
+    "id": "practice-w2-q10-hint",
+    "text": "Hint. The + operator joins the two pieces of text. There is no extra space unless one is included in the strings."
+  },
+  {
+    "id": "practice-w3-q1",
+    "text": "What does this code display?\n\nprint(\"ha\" * 2)"
+  },
+  {
+    "id": "practice-w3-q1-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q2",
+    "text": "What does this code display?\n\nprint(\"go\" * 3)"
+  },
+  {
+    "id": "practice-w3-q2-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q3",
+    "text": "What does this code display?\n\nprint(\"A\" * 4)"
+  },
+  {
+    "id": "practice-w3-q3-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q4",
+    "text": "What does this code display?\n\nprint(\"py\" * 5)"
+  },
+  {
+    "id": "practice-w3-q4-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q5",
+    "text": "What does this code display?\n\nprint(\"⭐\" * 2)"
+  },
+  {
+    "id": "practice-w3-q5-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q6",
+    "text": "What does this code display?\n\nprint(\"la\" * 3)"
+  },
+  {
+    "id": "practice-w3-q6-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q7",
+    "text": "What does this code display?\n\nprint(\"xo\" * 4)"
+  },
+  {
+    "id": "practice-w3-q7-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q8",
+    "text": "What does this code display?\n\nprint(\"be\" * 5)"
+  },
+  {
+    "id": "practice-w3-q8-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q9",
+    "text": "What does this code display?\n\nprint(\"Hi\" * 2)"
+  },
+  {
+    "id": "practice-w3-q9-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w3-q10",
+    "text": "What does this code display?\n\nprint(\"!\" * 3)"
+  },
+  {
+    "id": "practice-w3-q10-hint",
+    "text": "Hint. The * operator repeats a string. Count how many copies are needed."
+  },
+  {
+    "id": "practice-w4-q1",
+    "text": "What number does len(\"Python\") return?"
+  },
+  {
+    "id": "practice-w4-q1-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q2",
+    "text": "What number does len(\"apple\") return?"
+  },
+  {
+    "id": "practice-w4-q2-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q3",
+    "text": "What number does len(\"Grade5\") return?"
+  },
+  {
+    "id": "practice-w4-q3-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q4",
+    "text": "What number does len(\"robot\") return?"
+  },
+  {
+    "id": "practice-w4-q4-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q5",
+    "text": "What number does len(\"school\") return?"
+  },
+  {
+    "id": "practice-w4-q5-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q6",
+    "text": "What number does len(\"coding\") return?"
+  },
+  {
+    "id": "practice-w4-q6-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q7",
+    "text": "What number does len(\"butterfly\") return?"
+  },
+  {
+    "id": "practice-w4-q7-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q8",
+    "text": "What number does len(\"Hi!\") return?"
+  },
+  {
+    "id": "practice-w4-q8-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q9",
+    "text": "What number does len(\"string\") return?"
+  },
+  {
+    "id": "practice-w4-q9-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w4-q10",
+    "text": "What number does len(\"rainbow\") return?"
+  },
+  {
+    "id": "practice-w4-q10-hint",
+    "text": "Hint. len() counts every character, including spaces and punctuation."
+  },
+  {
+    "id": "practice-w5-q1",
+    "text": "In Python, what is the value of \"PYTHON\"[0]?"
+  },
+  {
+    "id": "practice-w5-q1-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q2",
+    "text": "In Python, what is the value of \"planet\"[1]?"
+  },
+  {
+    "id": "practice-w5-q2-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q3",
+    "text": "In Python, what is the value of \"orange\"[2]?"
+  },
+  {
+    "id": "practice-w5-q3-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q4",
+    "text": "In Python, what is the value of \"school\"[3]?"
+  },
+  {
+    "id": "practice-w5-q4-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q5",
+    "text": "In Python, what is the value of \"pencil\"[0]?"
+  },
+  {
+    "id": "practice-w5-q5-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q6",
+    "text": "In Python, what is the value of \"garden\"[1]?"
+  },
+  {
+    "id": "practice-w5-q6-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q7",
+    "text": "In Python, what is the value of \"rocket\"[2]?"
+  },
+  {
+    "id": "practice-w5-q7-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q8",
+    "text": "In Python, what is the value of \"friend\"[3]?"
+  },
+  {
+    "id": "practice-w5-q8-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q9",
+    "text": "In Python, what is the value of \"turtle\"[0]?"
+  },
+  {
+    "id": "practice-w5-q9-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w5-q10",
+    "text": "In Python, what is the value of \"coding\"[1]?"
+  },
+  {
+    "id": "practice-w5-q10-hint",
+    "text": "Hint. String positions start at index 0. The first character is at position 0."
+  },
+  {
+    "id": "practice-w6-q1",
+    "text": "What is the result of \"hello\".upper()?"
+  },
+  {
+    "id": "practice-w6-q1-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q2",
+    "text": "What is the result of \"python\".upper()?"
+  },
+  {
+    "id": "practice-w6-q2-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q3",
+    "text": "What is the result of \"good day\".upper()?"
+  },
+  {
+    "id": "practice-w6-q3-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q4",
+    "text": "What is the result of \"grade five\".upper()?"
+  },
+  {
+    "id": "practice-w6-q4-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q5",
+    "text": "What is the result of \"rainbow\".upper()?"
+  },
+  {
+    "id": "practice-w6-q5-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q6",
+    "text": "What is the result of \"robot\".upper()?"
+  },
+  {
+    "id": "practice-w6-q6-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q7",
+    "text": "What is the result of \"coding\".upper()?"
+  },
+  {
+    "id": "practice-w6-q7-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q8",
+    "text": "What is the result of \"little star\".upper()?"
+  },
+  {
+    "id": "practice-w6-q8-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q9",
+    "text": "What is the result of \"school\".upper()?"
+  },
+  {
+    "id": "practice-w6-q9-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w6-q10",
+    "text": "What is the result of \"string\".upper()?"
+  },
+  {
+    "id": "practice-w6-q10-hint",
+    "text": "Hint. upper() changes lowercase letters into capital letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q1",
+    "text": "What is the result of \"PYTHON\".lower()?"
+  },
+  {
+    "id": "practice-w7-q1-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q2",
+    "text": "What is the result of \"HELLO\".lower()?"
+  },
+  {
+    "id": "practice-w7-q2-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q3",
+    "text": "What is the result of \"GOOD DAY\".lower()?"
+  },
+  {
+    "id": "practice-w7-q3-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q4",
+    "text": "What is the result of \"GRADE FIVE\".lower()?"
+  },
+  {
+    "id": "practice-w7-q4-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q5",
+    "text": "What is the result of \"RAINBOW\".lower()?"
+  },
+  {
+    "id": "practice-w7-q5-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q6",
+    "text": "What is the result of \"ROBOT\".lower()?"
+  },
+  {
+    "id": "practice-w7-q6-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q7",
+    "text": "What is the result of \"CODING\".lower()?"
+  },
+  {
+    "id": "practice-w7-q7-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q8",
+    "text": "What is the result of \"LITTLE STAR\".lower()?"
+  },
+  {
+    "id": "practice-w7-q8-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q9",
+    "text": "What is the result of \"SCHOOL\".lower()?"
+  },
+  {
+    "id": "practice-w7-q9-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w7-q10",
+    "text": "What is the result of \"STRING\".lower()?"
+  },
+  {
+    "id": "practice-w7-q10-hint",
+    "text": "Hint. lower() changes capital letters into lowercase letters. Spaces stay as spaces."
+  },
+  {
+    "id": "practice-w8-q1",
+    "text": "What character does \"planet\"[0] give you?"
+  },
+  {
+    "id": "practice-w8-q1-hint",
+    "text": "Hint. Index 0 means the first character."
+  },
+  {
+    "id": "practice-w8-q2",
+    "text": "What character does \"rocket\"[-1] give you?"
+  },
+  {
+    "id": "practice-w8-q2-hint",
+    "text": "Hint. Index -1 means the last character."
+  },
+  {
+    "id": "practice-w8-q3",
+    "text": "What character does \"turtle\"[0] give you?"
+  },
+  {
+    "id": "practice-w8-q3-hint",
+    "text": "Hint. Index 0 means the first character."
+  },
+  {
+    "id": "practice-w8-q4",
+    "text": "What character does \"garden\"[-1] give you?"
+  },
+  {
+    "id": "practice-w8-q4-hint",
+    "text": "Hint. Index -1 means the last character."
+  },
+  {
+    "id": "practice-w8-q5",
+    "text": "What character does \"pencil\"[0] give you?"
+  },
+  {
+    "id": "practice-w8-q5-hint",
+    "text": "Hint. Index 0 means the first character."
+  },
+  {
+    "id": "practice-w8-q6",
+    "text": "What character does \"friend\"[-1] give you?"
+  },
+  {
+    "id": "practice-w8-q6-hint",
+    "text": "Hint. Index -1 means the last character."
+  },
+  {
+    "id": "practice-w8-q7",
+    "text": "What character does \"orange\"[0] give you?"
+  },
+  {
+    "id": "practice-w8-q7-hint",
+    "text": "Hint. Index 0 means the first character."
+  },
+  {
+    "id": "practice-w8-q8",
+    "text": "What character does \"school\"[-1] give you?"
+  },
+  {
+    "id": "practice-w8-q8-hint",
+    "text": "Hint. Index -1 means the last character."
+  },
+  {
+    "id": "practice-w8-q9",
+    "text": "What character does \"python\"[0] give you?"
+  },
+  {
+    "id": "practice-w8-q9-hint",
+    "text": "Hint. Index 0 means the first character."
+  },
+  {
+    "id": "practice-w8-q10",
+    "text": "What character does \"window\"[-1] give you?"
+  },
+  {
+    "id": "practice-w8-q10-hint",
+    "text": "Hint. Index -1 means the last character."
+  },
+  {
+    "id": "practice-w9-q1",
+    "text": "What is the result of (\"sun\" * 2).upper()?"
+  },
+  {
+    "id": "practice-w9-q1-hint",
+    "text": "Hint. First repeat the string using *. Then apply upper() to make all letters capital."
+  },
+  {
+    "id": "practice-w9-q2",
+    "text": "What is the output of len(\"tree\".upper())?"
+  },
+  {
+    "id": "practice-w9-q2-hint",
+    "text": "Hint. upper() changes letter case but does not change how many characters there are."
+  },
+  {
+    "id": "practice-w9-q3",
+    "text": "What is the output of (\"Ava\" + \"Joy\").lower()?"
+  },
+  {
+    "id": "practice-w9-q3-hint",
+    "text": "Hint. Join the two strings first, then change the joined text to lowercase."
+  },
+  {
+    "id": "practice-w9-q4",
+    "text": "What is the result of (\"hi\" * 2).upper()?"
+  },
+  {
+    "id": "practice-w9-q4-hint",
+    "text": "Hint. First repeat the string using *. Then apply upper() to make all letters capital."
+  },
+  {
+    "id": "practice-w9-q5",
+    "text": "What is the output of len(\"fish\".upper())?"
+  },
+  {
+    "id": "practice-w9-q5-hint",
+    "text": "Hint. upper() changes letter case but does not change how many characters there are."
+  },
+  {
+    "id": "practice-w9-q6",
+    "text": "What is the output of (\"Kai\" + \"Fox\").lower()?"
+  },
+  {
+    "id": "practice-w9-q6-hint",
+    "text": "Hint. Join the two strings first, then change the joined text to lowercase."
+  },
+  {
+    "id": "practice-w9-q7",
+    "text": "What is the result of (\"cat\" * 2).upper()?"
+  },
+  {
+    "id": "practice-w9-q7-hint",
+    "text": "Hint. First repeat the string using *. Then apply upper() to make all letters capital."
+  },
+  {
+    "id": "practice-w9-q8",
+    "text": "What is the output of len(\"book\".upper())?"
+  },
+  {
+    "id": "practice-w9-q8-hint",
+    "text": "Hint. upper() changes letter case but does not change how many characters there are."
+  },
+  {
+    "id": "practice-w9-q9",
+    "text": "What is the output of (\"Tara\" + \"Bee\").lower()?"
+  },
+  {
+    "id": "practice-w9-q9-hint",
+    "text": "Hint. Join the two strings first, then change the joined text to lowercase."
+  },
+  {
+    "id": "practice-w9-q10",
+    "text": "What is the result of (\"py\" * 2).upper()?"
+  },
+  {
+    "id": "practice-w9-q10-hint",
+    "text": "Hint. First repeat the string using *. Then apply upper() to make all letters capital."
+  },
+  {
+    "id": "practice-w10-q1",
+    "text": "A program runs len(\"Python\"). What answer should it show?"
+  },
+  {
+    "id": "practice-w10-q1-hint",
+    "text": "Hint. Count all the characters in the word."
+  },
+  {
+    "id": "practice-w10-q2",
+    "text": "What does \"tiger\".upper() return?"
+  },
+  {
+    "id": "practice-w10-q2-hint",
+    "text": "Hint. upper() makes every letter a capital."
+  },
+  {
+    "id": "practice-w10-q3",
+    "text": "What does \"SCHOOL\".lower() return?"
+  },
+  {
+    "id": "practice-w10-q3-hint",
+    "text": "Hint. lower() makes every letter lowercase."
+  },
+  {
+    "id": "practice-w10-q4",
+    "text": "What is printed by print(\"ha\" * 2)?"
+  },
+  {
+    "id": "practice-w10-q4-hint",
+    "text": "Hint. The * operator repeats text."
+  },
+  {
+    "id": "practice-w10-q5",
+    "text": "What is printed by print(\"Zara\" + \"Joy\")?"
+  },
+  {
+    "id": "practice-w10-q5-hint",
+    "text": "Hint. The + operator joins two strings."
+  },
+  {
+    "id": "practice-w10-q6",
+    "text": "A program runs len(\"garden\"). What answer should it show?"
+  },
+  {
+    "id": "practice-w10-q6-hint",
+    "text": "Hint. Count all the characters in the word."
+  },
+  {
+    "id": "practice-w10-q7",
+    "text": "What does \"school\".upper() return?"
+  },
+  {
+    "id": "practice-w10-q7-hint",
+    "text": "Hint. upper() makes every letter a capital."
+  },
+  {
+    "id": "practice-w10-q8",
+    "text": "What does \"WINDOW\".lower() return?"
+  },
+  {
+    "id": "practice-w10-q8-hint",
+    "text": "Hint. lower() makes every letter lowercase."
+  },
+  {
+    "id": "practice-w10-q9",
+    "text": "What is printed by print(\"hi\" * 4)?"
+  },
+  {
+    "id": "practice-w10-q9-hint",
+    "text": "Hint. The * operator repeats text."
+  },
+  {
+    "id": "practice-w10-q10",
+    "text": "What is printed by print(\"Dev\" + \"Cat\")?"
+  },
+  {
+    "id": "practice-w10-q10-hint",
+    "text": "Hint. The + operator joins two strings."
+  }
+]

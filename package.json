@@ -1,0 +1,32 @@
+{
+  "name": "grade5-python-string-explorers",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "qa:content": "node scripts/validate_question_bank.js",
+    "audio:preview": "node scripts/generate_audio.js --preview",
+    "audio:generate": "node scripts/generate_audio.js",
+    "audio:force": "node scripts/generate_audio.js --force",
+    "qa:audio": "node scripts/validate_audio_manifest.js"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.10"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
